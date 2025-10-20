@@ -1,0 +1,76 @@
+.box-1{
+    width: 10rem;
+    height: 10rem;
+    background: blueviolet;
+    border-radius: 50%;
+    margin-left:3rem ;
+    animation: SlideIn 2s ease-in-out infinite forwards ;
+}
+
+.box-2{
+    width: 10rem;
+    height: 10rem;
+    background: blue;
+    margin-top:3rem ;
+    animation: Spin 4s ease-in-out infinite forwards;
+} 
+
+    .box-3{
+    width: 10rem;
+    height: 10rem;
+    background: #a41e35;
+    transition:all 0.6s ease-in-out
+    }
+    .box-3:hover{
+        transform: rotate(79deg);
+    }
+
+    .box-4{
+    width: 10rem;
+    height: 10rem;
+    background: green;
+     transition:all 0.6s ease-in-out
+    
+    }
+
+    .box-4:hover{
+        transform: rotate(79deg);
+    }
+
+    @keyframes SlideIn{
+        0%{
+        transform: translateX(-200px);
+        opacity:0;
+        }
+
+        100%{
+            transform: translateX(0px);
+            opacity:1;
+        }
+    }
+
+     @keyframes Spin{
+        0%{
+        transform: rotate(0deg);
+        }
+
+        25%{
+            transform: rotate(90deg);
+            opacity:1;
+        }
+
+         50%{
+            transform: rotate(180deg);
+            opacity:1;
+        }
+
+         75%{
+            transform: rotate(270deg);
+            opacity:1;
+        }
+
+         100%{
+            transform: rotate(360deg);
+            opacity:1;
+        }
+    }

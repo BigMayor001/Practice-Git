@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Libertinus+Keyboard&family=Pacifico&display=swap');
+/* selector (tagname, class, id) { */
+    /* property: value */
+/* } */
+h1{
+    color: darkcyan;
+    font-size: 8rem !important;
+}
+ .title{
+    font-size: 10rem;
+ }
+ #title-1{
+    color: blueviolet;
+ }
+ #title-2{
+    color: chocolate;
+    font-size: 5rem;
+    font-family: sans-serif;
+ }
+
+.epunda-slab-style {
+  font-family: "Epunda Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.libertinus-keyboard-regular {
+  font-family: "Libertinus Keyboard", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+div{
+    height: 10rem;
+    width: 10rem;
+    background-color: darkorchid;
+    margin-bottom: 10px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+p{
+    text-decoration: underline;
+    letter-spacing: 10px;
+}

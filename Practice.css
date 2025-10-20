@@ -1,0 +1,90 @@
+/* h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-size: large;
+    color: rgb(169, 102, 20);
+} */
+
+/* div{
+    width: 25rem;
+    height: 20rem;
+    background-color: rgb(172, 223, 206);
+    margin-left: 2rem;
+    margin-top: 2rem;
+    padding-left: 20px;
+    border-width: 16px;
+    border-style: solid;
+    border-color: rgb(55, 85, 92);
+    transition: all 2s ease-in-out;
+   position: fixed;
+   z-index: 20;
+   left: 20px;
+   bottom: 0;
+}
+
+section{
+  width: 10rem;
+  height: 10rem;
+  background: #000;
+  border-width: 5px;
+  border-style: solid;
+  border-color: blue;
+  margin-bottom: 10px;
+  transition: all 2s ease-in-out;
+} */
+
+    
+/* body{
+    background-color: rgb(220, 247, 247);
+}
+
+div:hover{
+    background:burlywood ;
+} */
+/* 
+section{
+    width: 20rem;
+    height: 20rem;
+    background: greenyellow;
+    position: relative;
+}
+
+footer{
+    width: 20rem;
+    height: 20rem;
+    background: rgb(32, 178, 154);
+    position: absolute;
+    left: 6rem;
+    z-index: 30;
+    top: 6rem;
+
+
+}
+
+@media (width <= 768px){
+    section{
+        background:rgb(255, 0, 170) ;
+    } */
+
+    .gradient{
+     background: #833AB4;
+background: linear-gradient(5deg,rgba(131, 58, 180, 0.31) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    }
+    h2{
+        text-shadow: 22px 23px 4px rgba(33,30,30,0.92);
+    }
+
+.box{
+    width: 30rem;
+    height: 35rem;
+    background: rgb(20,20,50);
+   box-shadow: -15px -38px 33px 30px rgba(0,0,0,0.99);
+-webkit-box-shadow: -15px -38px 33px 30px rgba(0,0,0,0.99);
+-moz-box-shadow: -15px -38px 33px 30px rgba(0,0,0,0.99);
+}
+
+.shadow{
+    background-image: url(https://foto-c.com/assets/banner-BARWlzs9.png);
+    width: 20rem;
+    height: 20rem;
+}
